@@ -182,7 +182,7 @@ Below you can check the resources and objects available to be called through our
 | DNS Region  | dns/region  | the regions applied for the DNS | **GET** |
 | DNS Validation  | dns/validatedomainname  | function to validate the domain name  | **GET** |
 | Device  | devices  | devices available in rackcorp network | **GET** |
-| RC Transactions  | rctransactions  | transactions execute in rackcorp VM and network | **GET** |
+| RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
 
 
 ## METHODS:
@@ -210,7 +210,7 @@ This method is used to GET all records or one specific record. You must inform t
 In this query we are trying to search all customers with firstname = otto
 
 ### **PUT**
-This method is used to update any record. It uses a combination of url path with the json object in the request. 
+This method is used to update any record. It uses a combination of url path with content json object in the request. 
 
 * For example:
 Change the API Key status from ACTIVE to INACTIVE 
@@ -228,6 +228,25 @@ data request:
 
 ```
 
+### **POST**
+this method is used to insert a new record in the table. It requires a content object to send the data
+
+* For example:
+Create a new API Key 
+> https://api.rackcorp.net/api/v2.5/apiusers
+
+```js
+
+{
+  "data": {
+    "name": "My API Key Test",
+    "secret": "mytest@1234",
+    "customerid": 1,
+    "status": "ACTIVE"
+  }
+}
+
+```
 
 
 
