@@ -145,7 +145,15 @@ We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger Rest API</a>
 
 ### Errors
-If you call any resource with the wrong combination of method and query, you will receive the error below:
+If you call any resource with the wrong combination of method and query, you will get the error below:
+```js
+
+{
+    "code": "OK",
+    "message": "Unknown command"
+}
+
+```
 
 ### **GET**
 This method is used to GET all records or one specific record. You must inform the table/object that you wanna get information and specify the id if you wanna get only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
