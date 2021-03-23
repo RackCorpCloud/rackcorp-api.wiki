@@ -17,7 +17,7 @@ base API url development: https://api.dev.rackcorp.com/api/v2.5/
 version: preferably the latest production version available
 
 ## Using Rackcorp REST API
-Our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with you resources.
+Our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with your resources.
 
 ## PATHS
 As defined in REST standards, any object available through the API is called by the name in the path URL. 
