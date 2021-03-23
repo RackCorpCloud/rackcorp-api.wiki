@@ -176,7 +176,7 @@ Below you can check the resources and objects available to be called through our
 
 | table / object  | REST | Description | METHODS |
 | ------------- | ------------- | ------------- | ------------- |
-| DC  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
+| Datacenter  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
 | Customer  | customers  | customers records | **GET** |
 | API User  | apiusers  | the api keys available for the customer | **GET,PUT,POST,DELETE** |
 | Billing  | billing  | cost of Rackcorp resources accordingly the DC | **GET** |
