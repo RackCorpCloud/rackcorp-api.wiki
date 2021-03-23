@@ -205,16 +205,16 @@ If you call a resource which doesn't exist you will get the response below :
 This method is used to GET all records or one specific record. You must inform the table/object that you wanna get information and specify the `id` if you wanna get only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
 
 * For example:
-> https://api.rackcorp.net/api/v2.5/customers?firtname=otto
+> https://api.dev.rackcorp.com/api/v2.5/customers?companyname=RackCorp Development Team
 
-In this query we are trying to search all customers with firstname = otto
+In this query we are trying to search all customers with companyname = RackCorp Development Team
 
 ### **PUT**
 This method is used to update any record. It uses a combination of url path with content json object in the request. 
 
 * For example:
 Change the API Key status from ACTIVE to INACTIVE 
-> https://api.rackcorp.net/api/v2.5/apiusers/1
+> https://api.dev.rackcorp.com/api/v2.5/apiusers/1
 
 data request:
 ```js
