@@ -26,7 +26,7 @@ As defined in REST standards, any object available through the API is called by 
 ### Example:
 If you wanna get the information of all Datacenter (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
 
-This call will execute method **GET** and return all DC available in Rackcorp Global Network
+This call will execute method **GET** and returns all DC available in Rackcorp Global Network
 
 Response:
 ```js
