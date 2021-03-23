@@ -17,14 +17,14 @@ base API url development: https://api.dev.rackcorp.com/api/v2.5/
 version: preferenciable the last version available
 
 ## Using Rackcorp REST API
-Our procedure to use our APIs follow the REST standard, it means that you can easily implement the calls and get the responses in a format that will fit to any code.
+Our procedure to use our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with you resources.
 
 ## PATHS
-As defined in REST standards any object available through the API is called by the name. 
-> All calls must use lower case words in the URL and in the json data passed through the request
+As defined in REST standards, any object available through the API is called by the name in the path URL. 
+> All calls must use lower case words in the URL and in the json data object passed through the request
 
 ### Example:
-If you wanna get the information of Datacenter (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
+If you wanna get the information of all Datacenter (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
 
 This call will execute method **GET** and return all DC available in Rackcorp Global Network
 
@@ -74,7 +74,7 @@ Response:
 ```
 
 ### Another Example:
-If you wanna get one specific DC you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
+If you wanna get one specific DC, you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
 
 Where:
 * path API: https://api.dev.rackcorp.com/api/v2.5/
@@ -106,7 +106,7 @@ The calls described above are the standard for REST API calls. We will explain m
 *****obs: all responses will return the data encapsulated into the variable "data"**
 
 ## ERRORS
-We defined some standard errors which you can handle in our cose
+We defined some standard errors which you can handle in our code
 
 ### Access Denied
 This error inform that your key is not authorized to access the resource that you tried to reach
@@ -141,7 +141,7 @@ json text:
 ```
 
 ### OK
-this response returns when the call was successful processed. It can returns an object for a single response or an array for multiple objects
+This response returns when the call was successfully processed. It can returns an object for a single response or an array for multiple objects
 
 json text object:
 ```js
