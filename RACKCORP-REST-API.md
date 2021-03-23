@@ -1,12 +1,12 @@
 Welcome to the rackcorp-api wiki!
 
 # Description
-This document describes the basic use and applicability of Rackcorp REST API. In the next topics we will explain how our REST API works, how to implement in your code, and other important information.
+This document describes the basic use of Rackcorp REST API. In the next topics we will explain how our REST API works, how to implement in your code, and other important information.
 
 # **API latest version: v2.5**
 
 ## Basic access URL
-The access to the api depends on APIUUID key. Any customer can generate this key through our portal, below you can check the path in portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
+Most commands of the api require you to have a APIUUID key. Any customer can generate this key through our portal - see below for the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
 
 path: ADMINISTRATION -> API -> ADD
 
@@ -14,19 +14,19 @@ base API url production: https://api.rackcorp.net/api/v2.5/
 
 base API url development: https://api.dev.rackcorp.com/api/v2.5/
 
-version: preferenciable the last version available
+version: preferably the latest production version available
 
 ## Using Rackcorp REST API
-Our procedure to use our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with you resources.
+Our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with you resources.
 
 ## PATHS
 As defined in REST standards, any object available through the API is called by the name in the path URL. 
 > All calls must use lower case words in the URL and in the json data object passed through the request
 
 ### Example:
-If you wanna get the information of all Datacenter (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
+If you want to get the information of all Datacenters (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
 
-This call will execute method **GET** and returns all DC available in Rackcorp Global Network
+This call will execute method **GET** and returns all DCs available in Rackcorp's Global Network
 
 Response:
 ```js
@@ -74,7 +74,7 @@ Response:
 ```
 
 ### Another Example:
-If you wanna get one specific DC, you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
+If you want to view one specific DC, you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
 
 Where:
 * path API: https://api.dev.rackcorp.com/api/v2.5/
@@ -191,7 +191,7 @@ Below you can check the resources and objects available to be called through our
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 
-We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger Rest API</a>
+We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger REST API</a>
 
 ### Errors
 If you call a resource which doesn't exist you will get the response below :
@@ -205,7 +205,7 @@ If you call a resource which doesn't exist you will get the response below :
 ```
 
 ### **GET**
-This method is used to GET all records or one specific record. You must inform the table/object that you wanna get information and specify the `id` if you wanna get only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
+This method is used to GET all records or one specific record. You must inform the table/object that you want to get information and specify the `id` if you want to view only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
 
 * For example:
 > https://api.dev.rackcorp.com/api/v2.5/customers?companyname=RackCorp Development Team
