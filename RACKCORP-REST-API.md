@@ -10,9 +10,9 @@ The access to the api depends on APIUUID key. Any customer can generate this key
 
 path: ADMINISTRATION -> API -> ADD
 
-base API url production: https://api.rackcorp.net/api/v2.5
+base API url production: https://api.rackcorp.net/api/v2.5/
 
-base API url development: https://api.dev.rackcorp.com/api/v2.5
+base API url development: https://api.dev.rackcorp.com/api/v2.5/
 
 version: preferenciable the last version available
 
@@ -80,6 +80,7 @@ json text:
 ```
 
 ### Fault
+this error is related to a wrong request with wrong variables
 
 response:
 `http status: 200`
@@ -94,6 +95,34 @@ json text:
 
 ```
 
+### OK
+this response returns when the call was successful processed. It can returns an object for a single response or an array for multiple objects
+
+json text object:
+```js
+
+{
+  "code": "FAULT",
+  "message": "Some text message",
+  "data": {
+  }
+} 
+
+```
+
+json text array:
+```js
+
+{
+  "code": "FAULT",
+  "message": "Some text message",
+  "data": [{
+  }]
+} 
+
+```
+
+
 ## RESOURCES
 Below you can check the resources and objects available to be called through our API. We are working to add more and more resources which you can call using REST API. Keep reading our wiki and following us to maintain updated.
 
@@ -107,13 +136,16 @@ Below you can check the resources and objects available to be called through our
 | DNS Records  | dns/records  | the records of DNS related to a domain |
 | DNS Region  | dns/region  | the regions applied for the DNS |
 | DNS Validation  | dns/validatedomainname  | function to validate the domain name  |
-| Device  | devices  | devices available for the current customer   |
+| Device  | devices  | devices available in rackcorp network |
 
 
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 
 We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger Rest API</a>
+
+### Errors
+If you call any resource with the wrong combination of method and query, you will receive the error below:
 
 ### **GET**
 This method is used to GET all records or one specific record. You must inform the table/object that you wanna get information and specify the id if you wanna get only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
@@ -125,6 +157,9 @@ In this query we are trying to search all customers with firstname = otto
 
 ### **PUT**
 This method is used to update any record and it uses a combination of url path with the json object in the request. 
+
+* For example:
+> https://api.rackcorp.net/api/v2.5/customers
 
 
 
