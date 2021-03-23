@@ -216,12 +216,16 @@ Change the API Key status from ACTIVE to INACTIVE
 > https://api.rackcorp.net/api/v2.5/apiusers/1
 
 data request:
+```js
+
 {
   "data": {
     "customerid": 1,
     "status": "INACTIVE"
   }
 }
+
+```
 
 
 
