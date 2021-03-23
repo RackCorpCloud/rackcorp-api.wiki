@@ -7,43 +7,30 @@ Our network of 24 datacenter in 20 cities across 13 countries around the world
 | Location | Location | Location
 | ------------- | ------------- | ------------- |
 | Australia
-Sydney, Melbourne, Perth
-
+Sydney, Melbourne, Perth<br>
 Hong Kong
-Hong Kong
-
+Hong Kong<br>
 India
-Hyderabad
-
+Hyderabad<br>
 Japan
-Tokyo, Osaka
-
+Tokyo, Osaka<br>
 Kyrgyzstan
-Bishkek
-
+Bishkek<br>
 Germany
 Frankfurt |
-
 Mongolia
-Ulaanbaatar
-
+Ulaanbaatar<br>
 Netherlands
-Amsterdam
-
+Amsterdam<br>
 New Zealand
-Auckland
-
+Auckland<br>
 Philippines
-Makati, Carmona
-
+Makati, Carmona<br>
 Singapore
 Singapore |
-
 Thailand
-Bangkok, Chon Buri
-
+Bangkok, Chon Buri<br>
 United Kingdom
-London, Berkshire
-
+London, Berkshire<br>
 United States
 SEA, FMT, DA, NJ, WA |
