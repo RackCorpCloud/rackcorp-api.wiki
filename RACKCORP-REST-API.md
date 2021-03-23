@@ -229,7 +229,7 @@ data request:
 ```
 
 ### **POST**
-this method is used to insert a new record in the table. It requires a content object to send the data
+This method is used to insert a new record in the table. It requires a content object to send the data
 
 * For example:
 Create a new API Key 
@@ -247,6 +247,15 @@ Create a new API Key
 }
 
 ```
+
+### **DELETE**
+This method delete the record. You must inform the table/object that you wanna get information and specify the `id` if you wanna delete.
+
+* For example:
+Create a new API Key 
+> https://api.rackcorp.net/api/v2.5/apiusers/1
+
+obs: you don't send any content for DELETE method
 
 
 
