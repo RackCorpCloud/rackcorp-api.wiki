@@ -171,17 +171,18 @@ json text array:
 ## RESOURCES
 Below you can check the resources and objects available to be called through our API. We are working to add more and more resources which you can call using REST API. Keep reading our wiki and following us to maintain updated.
 
-| table / object  | REST | Description |
-| ------------- | ------------- | ------------- |
-| DC  | dcs  | datacenter available in Rackcorp Global Network |
-| Customer  | customers  | customers records |
-| API User  | apiusers  | the api keys available for the customer |
-| Billing  | billing  | cost of Rackcorp resources accordingly the DC |
-| DNS Domain | dns/domain  | the domains related to the customer |
-| DNS Records  | dns/records  | the records of DNS related to a domain |
-| DNS Region  | dns/region  | the regions applied for the DNS |
-| DNS Validation  | dns/validatedomainname  | function to validate the domain name  |
-| Device  | devices  | devices available in rackcorp network |
+| table / object  | REST | Description | METHODS |
+| ------------- | ------------- | ------------- | ------------- |
+| DC  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
+| Customer  | customers  | customers records | **GET** |
+| API User  | apiusers  | the api keys available for the customer | **GET,PUT,POST,DELETE** |
+| Billing  | billing  | cost of Rackcorp resources accordingly the DC | **GET** |
+| DNS Domain | dns/domain  | the domains related to the customer | **GET,PUT,POST,DELETE** |
+| DNS Records  | dns/records  | the records of DNS related to a domain | **GET,PUT,POST,DELETE** |
+| DNS Region  | dns/region  | the regions applied for the DNS | **GET** |
+| DNS Validation  | dns/validatedomainname  | function to validate the domain name  | **GET** |
+| Device  | devices  | devices available in rackcorp network | **GET** |
+| RC Transactions  | rctransactions  | transactions execute in rackcorp VM and network | **GET** |
 
 
 ## METHODS:
