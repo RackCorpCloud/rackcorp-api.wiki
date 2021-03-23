@@ -96,11 +96,13 @@ json text:
 | ------------- | ------------- | ------------- |
 | DC  | dcs  | datacenter available in Rackcorp Global Network |
 | Customer  | customers  | customers records |
-| Customer  | customers  | customers records |
-| Customer  | customers  | customers records |
-| Customer  | customers  | customers records |
-| Customer  | customers  | customers records |
-
+| API User  | apiusers  | the api keys available for the customer |
+| Billing  | billing  | cost of Rackcorp resources accordingly the DC |
+| DNS Domain | dns/domain  | the domains related to the customer |
+| DNS Records  | dns/records  | the records of DNS related to a domain |
+| DNS Region  | dns/region  | the regions applied for the DNS |
+| DNS Validation  | dns/validatedomainname  | function to validate the domain name  |
+| Device  | devices  | devices available for the current customer   |
 
 
 ## METHODS:
