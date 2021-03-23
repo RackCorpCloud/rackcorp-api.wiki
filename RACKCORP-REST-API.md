@@ -209,7 +209,7 @@ This method is used to GET all records or one specific record. You must inform t
 In this query we are trying to search all customers with firstname = otto
 
 ### **PUT**
-This method is used to update any record and it uses a combination of url path with the json object in the request. 
+This method is used to update any record. It uses a combination of url path with the json object in the request. 
 
 * For example:
 Change the API Key status from ACTIVE to INACTIVE 
