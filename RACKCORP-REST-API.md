@@ -10,26 +10,29 @@ The access to the api depends on APIUUID key. Any customer can generate this key
 
 path: ADMINISTRATION -> API -> ADD
 
-base API url: https://api.rackcorp.net/api/v2.5
+base API url production: https://api.rackcorp.net/api/v2.5
+
+base API url development: https://api.dev.rackcorp.com/api/v2.5
+
 version: preferenciable the last version available
 
 ## Using Rackcorp REST API
-Our procedure to use our APIs follow the REST standard, it means that you can easily implement the calls and get the responses in a format that will fit in any code.
+Our procedure to use our APIs follow the REST standard, it means that you can easily implement the calls and get the responses in a format that will fit to any code.
 
 ## PATHS
 As defined in REST standards any object available through the API is called by the name. 
 > All calls must use lower case words in the URL and in the json data passed through the request
 
 ### Example:
-If you wanna get the information of Datacenter (DC) you call https://api.rackcorp.net/api/v2.5/dcs
+If you wanna get the information of Datacenter (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
 
 This call will execute method **GET** and return all DC available in Rackcorp Global Network
 
 ### Another Example:
-If you wanna get one specific DC you call https://api.rackcorp.net/api/v2.5/dcs/1
+If you wanna get one specific DC you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
 
 Where:
-* path API: https://api.rackcorp.net/api/v2.5/
+* path API: https://api.dev.rackcorp.com/api/v2.5/
 * table: dcs
 * id: 1
 
@@ -92,6 +95,8 @@ json text:
 ```
 
 ## RESOURCES
+Below you can check the resources and objects available to be called through our API. We are working to add more and more resources which you can call using REST API. Keep reading our wiki and following us to maintain updated.
+
 | table / object  | REST | Description |
 | ------------- | ------------- | ------------- |
 | DC  | dcs  | datacenter available in Rackcorp Global Network |
@@ -108,6 +113,8 @@ json text:
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 
+We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger Rest API</a>
+
 ### **GET**
 This method is used to GET all records or one specific record. You must inform the table/object that you wanna get information and specify the id if you wanna get only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
 
@@ -115,6 +122,9 @@ This method is used to GET all records or one specific record. You must inform t
 > https://api.rackcorp.net/api/v2.5/customers?firtname=otto
 
 In this query we are trying to search all customers with firstname = otto
+
+### **PUT**
+This method is used to update any record and it uses a combination of url path with the json object in the request. 
 
 
 
