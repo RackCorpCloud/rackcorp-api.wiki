@@ -143,6 +143,9 @@ json text:
 ### OK
 This response returns when the call was successfully processed. It can returns an object for a single response or an array for multiple objects
 
+response:
+`http status: 200`
+
 json text object:
 ```js
 
