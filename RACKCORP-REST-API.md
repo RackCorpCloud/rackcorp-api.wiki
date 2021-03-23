@@ -28,6 +28,51 @@ If you wanna get the information of Datacenter (DC) you call https://api.dev.rac
 
 This call will execute method **GET** and return all DC available in Rackcorp Global Network
 
+Response:
+```js
+
+{
+  "matches": 35,
+  "code": "OK",
+  "message": "Datacentres Retrieved Successfully",
+  "data": [
+    {
+      "dcid": "71",
+      "dccode": "VOCUSIX-PER1",
+      "dcname": "VOCUSIX-PER1",
+      "dcdescription": "Australia, Perth (Vocus PerthIX)",
+      "dccountrycode": "AU",
+      "dccountryname": "Australia"
+    },
+    {
+      "dcid": "67",
+      "dccode": "VOCUS530-MEL1",
+      "dcname": "VOCUS530-MEL1",
+      "dcdescription": "Australia, Melbourne (Vocus 530 Collins)",
+      "dccountrycode": "AU",
+      "dccountryname": "Australia"
+    },
+    {
+      "dcid": "75",
+      "dccode": "RC-ZA-CLOUD1",
+      "dcname": "RC-ZA-CLOUD1",
+      "dcdescription": "South Africa DC1",
+      "dccountrycode": "SA",
+      "dccountryname": "South Africa"
+    },
+    {
+      "dcid": "1",
+      "dccode": "RC-US-TPH1",
+      "dcname": "RC-US-TPH1",
+      "dcdescription": "United States, Houston TX",
+      "dccountrycode": "US",
+      "dccountryname": "United States of America"
+    },...
+  ]
+}
+
+```
+
 ### Another Example:
 If you wanna get one specific DC you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
 
