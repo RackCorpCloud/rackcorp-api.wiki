@@ -9,7 +9,7 @@ Our network of 24 datacenter in 20 cities across 13 countries around the world
 | Australia
 Sydney, Melbourne, Perth<br>
 Hong Kong
-Hong Kong<br>
+Hong Kong\\
 India
 Hyderabad<br>
 Japan
