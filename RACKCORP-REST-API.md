@@ -18,7 +18,7 @@ Our procedure to use our APIs follow the REST standard, it means that you can ea
 
 ## PATHS
 As defined in REST standards any object available through the API is called by the name. 
-> All calls must use lower case words in the URL and in the json data passed through the objects
+> All calls must use lower case words in the URL and in the json data passed through the request
 
 ### Example:
 If you wanna get the information of Datacenter (DC) you call https://api.rackcorp.net/api/v2.5/dcs
@@ -28,9 +28,56 @@ This call will execute method **GET** and return all DC available in Rackcorp Gl
 ### Another Example:
 If you wanna get one specific DC you call https://api.rackcorp.net/api/v2.5/dcs/1
 
+Where:
+* path API: https://api.rackcorp.net/api/v2.5/
+* table: dcs
+* id: 1
+
 This call will execute method **GET** and specify the dcid=1 and return only the available record with dcid=1
 
+Response:
+`{
+  "code": "OK",
+  "message": "Datacentre Retrieved Successfully",
+  "data": {
+    "dcid": "1",
+    "dccode": "RC-US-TPH1",
+    "dcname": "RC-US-TPH1",
+    "dcdescription": "United States, Houston TX",
+    "dccountrycode": "US",
+    "dccountryname": "United States of America"
+  }
+}`
+
 The calls described above are the standard for REST API calls. We will explain more about each method in the next topic
+
+*****obs: all responses will return the data encapsulated into the variable "data"**
+
+## ERRORS
+We defined some standard errors which you can handle in our cose
+
+### Access Denied
+This error inform that your key is not authorized to access the resource that you tried to reach
+
+response:
+`http status: 403`
+
+json text:
+`{`
+  `"code": "ACCESS_DENIED",`
+  `"message": "Access Denied"`
+`}`
+
+### Fault
+
+response:
+`http status: 200`
+
+json text:
+`{`
+  `"code": "FAULT",`
+  `"message": "Some text error message"`
+`}`
 
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
