@@ -147,7 +147,7 @@ json text object:
 ```js
 
 {
-  "code": "FAULT",
+  "code": "OK",
   "message": "Some text message",
   "data": {
   }
@@ -159,7 +159,7 @@ json text array:
 ```js
 
 {
-  "code": "FAULT",
+  "code": "OK",
   "message": "Some text message",
   "data": [{
   }]
