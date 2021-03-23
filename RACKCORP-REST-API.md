@@ -190,7 +190,7 @@ We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger Rest API</a>
 
 ### Errors
-If you call a resource which doesn't exit you will get the response below :
+If you call a resource which doesn't exist you will get the response below :
 ```js
 
 {
@@ -212,7 +212,16 @@ In this query we are trying to search all customers with firstname = otto
 This method is used to update any record and it uses a combination of url path with the json object in the request. 
 
 * For example:
-> https://api.rackcorp.net/api/v2.5/customers
+Change the API Key status from ACTIVE to INACTIVE 
+> https://api.rackcorp.net/api/v2.5/apiusers/1
+
+data request:
+{
+  "data": {
+    "customerid": 1,
+    "status": "INACTIVE"
+  }
+}
 
 
 
