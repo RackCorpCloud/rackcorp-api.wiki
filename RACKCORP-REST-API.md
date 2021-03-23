@@ -172,7 +172,7 @@ json text array:
 
 
 ## RESOURCES
-Below you can check the resources and objects available to be called through our API. We are working to add more and more resources which you can call using REST API. Keep reading our wiki and following us to maintain updated.
+Below you can check the resources and objects available to be called through our API. We are working to add more and more resources which you can call using REST API. Keep reading our wiki and following us to keep updated.
 
 | table / object  | REST | Description | METHODS |
 | ------------- | ------------- | ------------- | ------------- |
