@@ -36,7 +36,9 @@ Where:
 This call will execute method **GET** and specify the dcid=1 and return only the available record with dcid=1
 
 Response:
-`{
+```js
+
+{
   "code": "OK",
   "message": "Datacentre Retrieved Successfully",
   "data": {
@@ -47,7 +49,9 @@ Response:
     "dccountrycode": "US",
     "dccountryname": "United States of America"
   }
-}`
+}
+
+```
 
 The calls described above are the standard for REST API calls. We will explain more about each method in the next topic
 
@@ -63,10 +67,14 @@ response:
 `http status: 403`
 
 json text:
-`{`
-  `"code": "ACCESS_DENIED",`
-  `"message": "Access Denied"`
-`}`
+```js
+
+{
+  "code": "ACCESS_DENIED",
+  "message": "Access Denied"
+}
+
+```
 
 ### Fault
 
@@ -74,10 +82,26 @@ response:
 `http status: 200`
 
 json text:
-`{`
-  `"code": "FAULT",`
-  `"message": "Some text error message"`
-`}`
+```js
+
+{
+  "code": "FAULT",
+  "message": "Some text error message"
+}
+
+```
+
+## RESOURCES
+| table / object  | REST | Description |
+| ------------- | ------------- | ------------- |
+| DC  | dcs  | datacenter available in Rackcorp Global Network |
+| Customer  | customers  | customers records |
+| Customer  | customers  | customers records |
+| Customer  | customers  | customers records |
+| Customer  | customers  | customers records |
+| Customer  | customers  | customers records |
+
+
 
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
