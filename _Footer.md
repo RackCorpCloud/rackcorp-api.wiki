@@ -4,7 +4,7 @@ RackCorp Secure Cloud is an Australian owned Infrastructure as a Service (IaaS) 
 Our network of 24 datacenter in 20 cities across 13 countries around the world
 
 ### Locations
-| ----------- | ----------- | ----------- |
+| table / object | ----------- | ----------- | ----------- |
 | * Australia
 > Sydney, Melbourne, Perth
 
