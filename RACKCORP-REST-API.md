@@ -103,7 +103,7 @@ Response:
 
 The calls described above are the standard for REST API calls. We will explain more about each method in the next topic
 
-*****obs: all responses will return the data encapsulated into the variable "data"**
+*****obs: all responses will return the response encapsulated into the variable "data"**
 
 ## ERRORS
 We defined some standard errors which you can handle in our code
