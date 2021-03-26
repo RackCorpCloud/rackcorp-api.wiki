@@ -186,6 +186,7 @@ Below you can check the resources and objects available to be called through our
 | DNS Validation  | dns/validatedomainname  | function to validate the domain name  | **GET** |
 | Device  | devices  | devices available in rackcorp network | **GET** |
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
+| Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
 
 
 ## METHODS:
