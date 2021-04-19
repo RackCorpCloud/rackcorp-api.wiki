@@ -3,18 +3,20 @@ Welcome to the rackcorp-api wiki!
 # Description
 This document describes the basic use of Rackcorp REST API. In the next topics we will explain how our REST API works, how to implement in your code, and other important information.
 
-# **API latest version: v2.5**
+# **API latest version: v2.6**
 
 ## Basic access URL
 Most commands of the api require you to have a APIUUID key. Any customer can generate this key through our portal - see below for the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
 
 path: ADMINISTRATION -> API -> ADD
 
-base API url production: https://api.rackcorp.net/api/v2.5/
+base API url production: https://api.rackcorp.net/api/v2.6/
 
-base API url development: https://api.dev.rackcorp.com/api/v2.5/
+base API url development: https://api.dev.rackcorp.com/api/v2.6/
 
 version: preferably the latest production version available
+
+**Import: to use REST API standard format the API Key must have the permissions addressed to the key. Otherwise, the standard response 'Access Denied' will be displayed.**
 
 ## Using Rackcorp REST API
 Our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with your resources.
