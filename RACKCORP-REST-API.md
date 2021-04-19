@@ -16,7 +16,7 @@ base API url development: https://api.dev.rackcorp.com/api/v2.6/
 
 version: preferably the latest production version available
 
-**Import: to use REST API standard format the API Key must have the permissions addressed to the key. Otherwise, the standard response 'Access Denied' will be displayed.**
+**Import: to use REST API standard format, the API Key must have the permissions addressed to the key. Otherwise, the standard response 'Access Denied' will be displayed.**
 
 ## Using Rackcorp REST API
 Our APIs follow the REST standards, it means that you can easily implement procedures in your system using Rackcorp API and improve the integration with your resources.
