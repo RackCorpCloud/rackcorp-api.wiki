@@ -6,7 +6,7 @@ This document describes the basic use of Rackcorp REST API. In the next topics w
 # **API latest version: v2.6**
 
 ## Basic access URL
-Most commands of the api require you to have a APIUUID key. Any customer can generate this key through our portal - see below for the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
+Most commands of the api require you to have an APIUUID key. Any customer can generate this key through our portal - see below for the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
 
 path: ADMINISTRATION -> API -> ADD
 
@@ -262,10 +262,10 @@ Create a new API Key
 This method delete the record. You must inform the table/object that you wanna get information and specify the `id` if you wanna delete.
 
 * For example:
-Create a new API Key 
-> https://api.rackcorp.net/api/v2.5/apiusers/1
+Delete an API Key 
+> https://api.rackcorp.net/api/v2.6/apiusers/1
 
-obs: you don't send any content for DELETE method
+obs: you don't send any content for DELETE method. In some functions you need to send query some extra data in query string in the URL
 
 
 
