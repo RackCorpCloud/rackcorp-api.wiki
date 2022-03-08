@@ -3,16 +3,16 @@ Welcome to the rackcorp-api wiki!
 # Description
 This document describes the basic use of Rackcorp REST API. In the next topics we will explain how our REST API works, how to implement in your code, and other important information.
 
-# **API latest version: v2.6**
+# **API latest version: v2.7**
 
 ## Basic access URL
-Most commands of the api require you to have an APIUUID key. Any customer can generate this key through our portal - see below for the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
+Most commands of the api functions require you to have an APIUUID key. Any customer can generate this key through our portal - see below the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
 
 path: ADMINISTRATION -> API -> ADD
 
-base API url production: https://api.rackcorp.net/api/v2.6/
+base API url production: https://api.rackcorp.net/api/v2.7/
 
-base API url development: https://api.dev.rackcorp.com/api/v2.6/
+base API url development: https://api.dev.rackcorp.com/api/v2.7/
 
 version: preferably the latest production version available
 
@@ -26,7 +26,7 @@ As defined in REST standards, any object available through the API is called by 
 > All calls must use lower case words in the URL and in the json data object passed through the request
 
 ### Example:
-If you want to get the information of all Datacenters (DC) you call https://api.dev.rackcorp.com/api/v2.5/dcs
+If you want to get the information of all Datacenters (DC) you call https://api.dev.rackcorp.com/api/v2.7/dcs
 
 This call will execute method **GET** and returns all DCs available in Rackcorp's Global Network
 
@@ -76,10 +76,10 @@ Response:
 ```
 
 ### Another Example:
-If you want to view one specific DC, you call https://api.dev.rackcorp.com/api/v2.5/dcs/1
+If you want to view one specific DC, you call https://api.dev.rackcorp.com/api/v2.7/dcs/1
 
 Where:
-* path API: https://api.dev.rackcorp.com/api/v2.6/
+* path API: https://api.dev.rackcorp.com/api/v2.7/
 * table: dcs
 * id: 1
 
@@ -198,7 +198,7 @@ Below you can check the resources and objects available to be called through our
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 
-We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.5/2.5">Rackcorp Swagger REST API</a>
+We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.7/2.7">Rackcorp Swagger REST API</a>
 
 ### Errors
 If you call a resource which doesn't exist you will get the response below :
@@ -215,16 +215,16 @@ If you call a resource which doesn't exist you will get the response below :
 This method is used to GET all records or one specific record. You must inform the table/object that you want to get information and specify the `id` if you want to view only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
 
 * For example:
-> https://api.dev.rackcorp.com/api/v2.5/customers?companyname=RackCorp Development Team
+> https://api.dev.rackcorp.com/api/v2.7/customers?companyname=RackCorp Development Team
 
-In this query we are trying to search all customers with companyname = RackCorp Development Team
+In this query, we are trying to search all customers with companyname = RackCorp Development Team
 
 ### **PUT**
 This method is used to update any record. It uses a combination of url path with content json object in the request. 
 
 * For example:
 Change the API Key status from ACTIVE to INACTIVE 
-> https://api.dev.rackcorp.com/api/v2.5/apiusers/1
+> https://api.dev.rackcorp.com/api/v2.7/apiusers/1
 
 data request:
 ```js
@@ -243,7 +243,7 @@ This method is used to insert a new record in the table. It requires a content o
 
 * For example:
 Create a new API Key 
-> https://api.rackcorp.net/api/v2.5/apiusers
+> https://api.rackcorp.net/api/v2.7/apiusers
 
 ```js
 
@@ -263,7 +263,7 @@ This method delete the record. You must inform the table/object that you wanna g
 
 * For example:
 Delete an API Key 
-> https://api.rackcorp.net/api/v2.6/apiusers/1
+> https://api.rackcorp.net/api/v2.7/apiusers/1
 
 obs: you don't send any content for DELETE method. In some functions you need to send query some extra data in query string in the URL
 
