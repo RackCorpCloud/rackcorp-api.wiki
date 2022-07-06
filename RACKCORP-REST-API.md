@@ -191,7 +191,6 @@ Below you can check the resources and objects available to be called through our
 | IP  | device/ips  | IPs which belongs to Network Interfaces by devices available in rackcorp network | **GET, PUT, POST, DELETE** |
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
 | Email Password | email/updatepassword | Update the password for emails | **POST** |
-|
 | Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
 
 
