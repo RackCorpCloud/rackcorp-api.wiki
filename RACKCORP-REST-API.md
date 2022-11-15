@@ -197,7 +197,7 @@ Below you can check the resources and objects available to be called through our
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 
-We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/RackcorpAPI-v2.7/2.7">Rackcorp Swagger REST API</a>
+We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/Rackcorp-REST-API/2.7">Rackcorp Swagger REST API</a>
 
 ### Errors
 If you call a resource which doesn't exist you will get the response below :
