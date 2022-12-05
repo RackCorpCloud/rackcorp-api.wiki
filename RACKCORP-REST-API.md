@@ -195,7 +195,7 @@ Below you can check the resources and objects available to be called through our
 | Order Confirm | order/confirm/server | Confirm  and deploy new VM's | **GET** |
 | Products Tags | products/tags | List all tags for products in Rackcorp | **GET** |
 | Products Pricing | products/pricing |  List the price of products in Rackcorp based in Customer | **GET**|
-| Products OS | products/os | List of the OS offered by Rackcorp to deploy in VM's | **GET** |
+| Products VM's OS | products/os | List of the OS offered by Rackcorp to deploy in VM's | **GET** |
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
 | Email | emails | list emails, create and update emails box | **GET, POST, PUT** |
 | Email Password | email/updatepassword | Update the password for emails | **POST** |
