@@ -3,16 +3,16 @@ Welcome to the rackcorp-api wiki!
 # Description
 This document describes the basic use of Rackcorp REST API. In the next topics we will explain how our REST API works, how to implement in your code, and other important information.
 
-# **API latest version: v2.7**
+# **API latest version: v2.8**
 
 ## Basic access URL
 Most commands of the api functions require you to have an APIUUID key. Any customer can generate this key through our portal - see below the menu path in the portal to generate the key. Also, you can generate as many keys you need, and restrict the access for each key.
 
 path: ADMINISTRATION -> API -> ADD
 
-base API url production: https://api.rackcorp.net/api/v2.7/
+base API url production: https://api.rackcorp.net/api/v2.8/
 
-base API url development: https://api.dev.rackcorp.com/api/v2.7/
+base API url development: https://api.dev.rackcorp.com/api/v2.8/
 
 version: preferably the latest production version available
 
@@ -26,7 +26,7 @@ As defined in REST standards, any object available through the API is called by 
 > All calls must use lower case words in the URL and in the json data object passed through the request
 
 ### Example:
-If you want to get the information of all Datacenters (DC) you call https://api.dev.rackcorp.com/api/v2.7/dcs
+If you want to get the information of all Datacenters (DC) you call https://api.dev.rackcorp.com/api/v2.8/dcs
 
 This call will execute method **GET** and returns all DCs available in Rackcorp's Global Network
 
@@ -76,10 +76,10 @@ Response:
 ```
 
 ### Another Example:
-If you want to view one specific DC, you call https://api.dev.rackcorp.com/api/v2.7/dcs/1
+If you want to view one specific DC, you call https://api.dev.rackcorp.com/api/v2.8/dcs/1
 
 Where:
-* path API: https://api.dev.rackcorp.com/api/v2.7/
+* path API: https://api.dev.rackcorp.com/api/v2.8/
 * table: dcs
 * id: 1
 
@@ -179,7 +179,8 @@ Below you can check the resources and objects available to be called through our
 | table / object  | REST | Description | METHODS |
 | ------------- | ------------- | ------------- | ------------- |
 | Datacenter  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
-| Customer  | customers  | customers records | **GET** |
+| Customer  | customers  | customers records | **GET, POST, PUT** |
+| Customer Signup | customers/signup | customer signup in Rackcorp portal | **POST** |
 | API User  | apiusers  | the api keys available for the customer | **GET,PUT,POST,DELETE** |
 | Billing  | billing  | cost of Rackcorp resources accordingly the DC | **GET** |
 | DNS Domain | dns/domain  | the domains related to the customer | **GET,PUT,POST,DELETE** |
@@ -187,17 +188,25 @@ Below you can check the resources and objects available to be called through our
 | DNS Region  | dns/region  | the regions applied for the DNS | **GET** |
 | DNS Validation  | dns/validatedomainname  | function to validate the domain name  | **GET** |
 | Device  | devices  | devices available in rackcorp network | **GET** |
-| NIC  | device/nic  | Network Interfaces by devices available in rackcorp network | **GET, PUT, POST, DELETE** |
+| NIC  | device/nic  | Network Interfaces by devices available in rackcorp network | **GET** |
 | IP  | device/ips  | IPs which belongs to Network Interfaces by devices available in rackcorp network | **GET, PUT, POST, DELETE** |
+| Load Balancer | List the CDN load balancers | **GET** |
+| Order Create | order/create/server | Create new order to deploy new VM's | **POST** |
+| Order Confirm | order/confirm/server | Confirm  and deploy new VM's | **GET** |
+| Products Tags | products/tags | List all tags for products in Rackcorp | **GET** |
+| Products Pricing | products/pricing |  List the price of products in Rackcorp based in Customer | **GET**|
+| Products OS | products/os | List of the OS offered by Rackcorp to deploy in VM's | **GET** |
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
+| Email | emails | list emails, create and update emails box | **GET, POST, PUT** |
 | Email Password | email/updatepassword | Update the password for emails | **POST** |
 | Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
+| Virtual LAN IP | ipnetwork | the IP's by VLAN related by customer | **GET** |
 
 
 ## METHODS:
 We allow to connect through our API using **GET, PUT, POST, DELETE** methods
 
-We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/Rackcorp-REST-API/2.7">Rackcorp Swagger REST API</a>
+We put all details of each resource with types, instructions how to use, and more in API tool called swagger. Please check this tool to learn more how to use our API in <a target="_black" href="https://app.swaggerhub.com/apis/RackCorp/Rackcorp-REST-API/2.8">Rackcorp Swagger REST API</a>
 
 ### Errors
 If you call a resource which doesn't exist you will get the response below :
@@ -214,7 +223,7 @@ If you call a resource which doesn't exist you will get the response below :
 This method is used to GET all records or one specific record. You must inform the table/object that you want to get information and specify the `id` if you want to view only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
 
 * For example:
-> https://api.dev.rackcorp.com/api/v2.7/customers?companyname=RackCorp Development Team
+> https://api.dev.rackcorp.com/api/v2.8/customers?companyname=RackCorp Development Team
 
 In this query, we are trying to search all customers with companyname = RackCorp Development Team
 
@@ -223,7 +232,7 @@ This method is used to update any record. It uses a combination of url path with
 
 * For example:
 Change the API Key status from ACTIVE to INACTIVE 
-> https://api.dev.rackcorp.com/api/v2.7/apiusers/1
+> https://api.dev.rackcorp.com/api/v2.8/apiusers/1
 
 data request:
 ```js
@@ -242,7 +251,7 @@ This method is used to insert a new record in the table. It requires a content o
 
 * For example:
 Create a new API Key 
-> https://api.rackcorp.net/api/v2.7/apiusers
+> https://api.rackcorp.net/api/v2.8/apiusers
 
 ```js
 
@@ -262,7 +271,7 @@ This method delete the record. You must inform the table/object that you wanna g
 
 * For example:
 Delete an API Key 
-> https://api.rackcorp.net/api/v2.7/apiusers/1
+> https://api.rackcorp.net/api/v2.8/apiusers/1
 
 obs: you don't send any content for DELETE method. In some functions you need to send query some extra data in query string in the URL
 
