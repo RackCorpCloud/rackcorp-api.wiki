@@ -190,7 +190,7 @@ Below you can check the resources and objects available to be called through our
 | Device  | devices  | devices available in rackcorp network | **GET** |
 | NIC  | device/nic  | Network Interfaces by devices available in rackcorp network | **GET** |
 | IP  | device/ips  | IPs which belongs to Network Interfaces by devices available in rackcorp network | **GET, PUT, POST, DELETE** |
-| Load Balancer | List the CDN load balancers | **GET** |
+| Load Balancer | loadbalancers | List the CDN load balancers by customer |  **GET** |
 | Order Create | order/create/server | Create new order to deploy new VM's | **POST** |
 | Order Confirm | order/confirm/server | Confirm  and deploy new VM's | **GET** |
 | Products Tags | products/tags | List all tags for products in Rackcorp | **GET** |
