@@ -12,8 +12,6 @@ path: ADMINISTRATION -> API -> ADD
 
 base API url production: https://api.rackcorp.net/api/v2.8/
 
-base API url development: https://api.dev.rackcorp.com/api/v2.8/
-
 version: preferably the latest production version available
 
 **Import: to use REST API standard format, the API Key must have the permissions addressed to the key. Otherwise, the standard response 'Access Denied' will be displayed.**
@@ -26,7 +24,7 @@ As defined in REST standards, any object available through the API is called by 
 > All calls must use lower case words in the URL and in the json data object passed through the request
 
 ### Example:
-If you want to get the information of all Datacenters (DC) you call https://api.dev.rackcorp.com/api/v2.8/dcs
+If you want to get the information of all Datacenters (DC) you call https://api.rackcorp.net/api/v2.8/dcs
 
 This call will execute method **GET** and returns all DCs available in Rackcorp's Global Network
 
@@ -76,10 +74,10 @@ Response:
 ```
 
 ### Another Example:
-If you want to view one specific DC, you call https://api.dev.rackcorp.com/api/v2.8/dcs/1
+If you want to view one specific DC, you call https://api.rackcorp.net/api/v2.8/dcs/1
 
 Where:
-* path API: https://api.dev.rackcorp.com/api/v2.8/
+* path API: https://api.rackcorp.net/api/v2.8/
 * table: dcs
 * id: 1
 
@@ -223,7 +221,7 @@ If you call a resource which doesn't exist you will get the response below :
 This method is used to GET all records or one specific record. You must inform the table/object that you want to get information and specify the `id` if you want to view only one record. Some tables/object you will be able to search with different conditionals. In this case you must use query string.
 
 * For example:
-> https://api.dev.rackcorp.com/api/v2.8/customers?companyname=RackCorp Development Team
+> https://api.rackcorp.net/api/v2.8/customers?companyname=RackCorp Development Team
 
 In this query, we are trying to search all customers with companyname = RackCorp Development Team
 
@@ -232,7 +230,7 @@ This method is used to update any record. It uses a combination of url path with
 
 * For example:
 Change the API Key status from ACTIVE to INACTIVE 
-> https://api.dev.rackcorp.com/api/v2.8/apiusers/1
+> https://api.rackcorp.net/api/v2.8/apiusers/1
 
 data request:
 ```js
