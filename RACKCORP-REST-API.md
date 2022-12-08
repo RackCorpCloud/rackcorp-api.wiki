@@ -201,7 +201,7 @@ Below you can check the resources and objects available to be called through our
 | Order Confirm | order/confirm/server | Confirm  and deploy new VM's | **GET** |
 | Products Tags | products/tags | List all tags for products in Rackcorp | **GET** |
 | Products Pricing | products/pricing |  List the price of Rackcorp products based on Customer | **GET**|
-| Products VM's OS | products/os | List of the OS offered by Rackcorp to deploy in VM's | **GET** |
+| Products VM's OS | products/os | List of OS offered by Rackcorp to deploy in VM's | **GET** |
 | Products Unit | products/unit | List of the unit for each service if applicable | **GET** |
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
 | Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
