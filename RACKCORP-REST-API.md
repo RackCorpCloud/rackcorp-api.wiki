@@ -176,16 +176,24 @@ Below you can check the resources and objects available to be called through our
 
 | table / object  | REST | Description | METHODS |
 | ------------- | ------------- | ------------- | ------------- |
-| Datacenter  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
-| Customer  | customers  | customers records | **GET, POST, PUT** |
-| Customer Signup | customers/signup | customer signup in Rackcorp portal | **POST** |
 | API User  | apiusers  | the api keys available for the customer | **GET,PUT,POST,DELETE** |
-| Billing  | billing  | cost of Rackcorp resources accordingly the DC | **GET** |
+| Billing Currencies  | billing/currencies  | List of active currencies which Rackcorp accept | **GET** |
+| Billing Quotes  | billing/quote  | List of quotations by customer | **GET** |
+| Billing Validate Promocode  | billing/promocode/validate  | function to validate the promocode | **GET** |
+| Billing Promocodes  | billing/promocode  | list of promocodes by customer, create new campaign and update campaign | **GET, POST, PUT** |
+| Billing Promocodes Campaign | billing/service/promo  | list of promocodes campaign by customer | **GET** |
+| Billing Promocodes Types | billing/promo/types  | list of promocodes types | **GET** |
+| Customer  | customers  | customers records | **GET, POST, PUT** |
+| Customer  | customers/reseller  | create customers as reseller | **POST** |
+| Customer Signup | customers/signup | customer signup in Rackcorp portal | **POST** |
+| Datacenter  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
 | DNS Domain | dns/domain  | the domains related to the customer | **GET,PUT,POST,DELETE** |
 | DNS Records  | dns/records  | the records of DNS related to a domain | **GET,PUT,POST,DELETE** |
 | DNS Region  | dns/region  | the regions applied for the DNS | **GET** |
 | DNS Validation  | dns/validatedomainname  | function to validate the domain name  | **GET** |
 | Device  | devices  | devices available in rackcorp network | **GET** |
+| Email | emails | list emails, create and update emails box | **GET, POST, PUT** |
+| Email Password | emails/updatepassword | Update the password for emails | **POST** |
 | NIC  | device/nic  | Network Interfaces by devices available in rackcorp network | **GET** |
 | IP  | device/ips  | IPs which belongs to Network Interfaces by devices available in rackcorp network | **GET, PUT, POST, DELETE** |
 | Load Balancer | loadbalancers | List the CDN load balancers by customer |  **GET** |
@@ -194,11 +202,15 @@ Below you can check the resources and objects available to be called through our
 | Products Tags | products/tags | List all tags for products in Rackcorp | **GET** |
 | Products Pricing | products/pricing |  List the price of products in Rackcorp based in Customer | **GET**|
 | Products VM's OS | products/os | List of the OS offered by Rackcorp to deploy in VM's | **GET** |
+| Products Unit | products/unit | List of the unit for each service if applicable | **GET** |
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
-| Email | emails | list emails, create and update emails box | **GET, POST, PUT** |
-| Email Password | email/updatepassword | Update the password for emails | **POST** |
 | Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
 | Virtual LAN IP | ipnetwork | the IP's by VLAN related by customer | **GET** |
+| Storage SFTP | storagesftp | List storage sftp by customer, create and update sftp settings | **GET, POST, PUT** |
+| Storage SFTP Regions | storagesftpregions | List storage sftp regions | **GET** |
+| Storage SFTP Users | storagesftpusers | List storage sftp users by customer | **GET, POST, PUT** |
+| Tickets | tickets | List tickets by customer | **GET, POST, PUT** |
+| User | user | create a new user for a customer | **POST** |
 
 
 ## METHODS:
