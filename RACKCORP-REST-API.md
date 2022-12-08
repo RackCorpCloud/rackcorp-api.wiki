@@ -184,7 +184,7 @@ Below you can check the resources and objects available to be called through our
 | Billing Promocodes Campaign | billing/service/promo  | list of promocodes campaign by customer | **GET** |
 | Billing Promocodes Types | billing/promo/types  | list of promocodes types | **GET** |
 | Customer  | customers  | customers records | **GET, POST, PUT** |
-| Customer  | customers/reseller  | create customers as reseller | **POST** |
+| Customer Reseller | customers/reseller  | create customers as reseller | **POST** |
 | Customer Signup | customers/signup | customer signup in Rackcorp portal | **POST** |
 | Datacenter  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
 | DNS Domain | dns/domain  | the domains related to the customer | **GET,PUT,POST,DELETE** |
