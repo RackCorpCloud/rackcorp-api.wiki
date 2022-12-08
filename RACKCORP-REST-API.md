@@ -206,9 +206,9 @@ Below you can check the resources and objects available to be called through our
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
 | Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
 | Virtual LAN IP | ipnetwork | the IP's by VLAN related by customer | **GET** |
-| Storage SFTP | storagesftp | List storage sftp by customer, create and update sftp settings | **GET, POST, PUT** |
+| Storage SFTP | storagesftp | List storage sftp by customer, create and update sftp settings | **GET, POST, PUT, DELETE** |
 | Storage SFTP Regions | storagesftpregions | List storage sftp regions | **GET** |
-| Storage SFTP Users | storagesftpusers | List storage sftp users by customer | **GET, POST, PUT** |
+| Storage SFTP Users | storagesftpusers | List storage sftp users by customer | **GET, POST, PUT, DELETE** |
 | Tickets | tickets | List tickets by customer | **GET, POST, PUT** |
 | User | user | create a new user for a customer | **POST** |
 
