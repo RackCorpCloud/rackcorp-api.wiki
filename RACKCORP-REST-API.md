@@ -179,13 +179,7 @@ Below you can check the resources and objects available to be called through our
 | API User  | apiusers  | the api keys available for the customer | **GET,PUT,POST,DELETE** |
 | Billing Currencies  | billing/currencies  | List of active currencies which Rackcorp accept | **GET** |
 | Billing Quotes  | billing/quote  | List of quotations by customer | **GET** |
-| Billing Validate Promocode  | billing/promocode/validate  | function to validate the promocode | **GET** |
-| Billing Promocodes  | billing/promocode  | list of promocodes by customer, create new campaign and update campaign | **GET, POST, PUT** |
-| Billing Promocodes Campaign | billing/service/promo  | list of promocodes campaign by customer | **GET** |
-| Billing Promocodes Types | billing/promo/types  | list of promocodes types | **GET** |
 | Customer  | customers  | customers records | **GET, POST, PUT** |
-| Customer Reseller | customers/reseller  | create customers as reseller | **POST** |
-| Customer Signup | customers/signup | customer signup in Rackcorp portal | **POST** |
 | Datacenter  | dcs  | datacenter available in Rackcorp Global Network | **GET** |
 | DNS Domain | dns/domain  | the domains related to the customer | **GET,PUT,POST,DELETE** |
 | DNS Records  | dns/records  | the records of DNS related to a domain | **GET,PUT,POST,DELETE** |
@@ -194,6 +188,8 @@ Below you can check the resources and objects available to be called through our
 | Device  | devices  | devices available in rackcorp network | **GET** |
 | Email | emails | list emails, create and update emails box | **GET, POST, PUT** |
 | Email Password | emails/updatepassword | Update the password for emails | **POST** |
+| File | files | list files, create files on portal | **GET,POST** |
+| File Info | files/info | get file details | **GET** |
 | NIC  | device/nic  | Network Interfaces by devices available in rackcorp network | **GET** |
 | IP  | device/ips  | IPs which belongs to Network Interfaces by devices available in rackcorp network | **GET, PUT, POST, DELETE** |
 | Load Balancer | loadbalancers | List the CDN load balancers by customer |  **GET** |
@@ -209,6 +205,10 @@ Below you can check the resources and objects available to be called through our
 | Storage SFTP | storagesftp | List storage sftp by customer, create and update sftp settings | **GET, POST, PUT, DELETE** |
 | Storage SFTP Regions | storagesftpregions | List storage sftp regions | **GET** |
 | Storage SFTP Users | storagesftpusers | List storage sftp users by customer | **GET, POST, PUT, DELETE** |
+| Storage S3 Credentials | s3/crendentials | List s3 credentials by customer, create and update s3 credentials | **GET, POST, PUT, DELETE** |
+| Storage S3 Buckets | s3/buckets | List s3 bucket by customer, create and update s3 buckets | **GET, POST, PUT, DELETE** |
+| Storage S3 Buckets | s3/buckets/availability | Check s3 bucket availability | **GET** |
+| Storage S3 Regions | s3/regions | List s3 regions | **GET** |
 | Tickets | tickets | List tickets by customer | **GET, POST, PUT** |
 | User | user | create a new user for a customer | **POST** |
 
