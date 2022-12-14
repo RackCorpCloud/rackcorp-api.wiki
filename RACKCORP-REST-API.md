@@ -202,11 +202,11 @@ Below you can check the resources and objects available to be called through our
 | RC Transactions  | rctransactions  | transactions executed in rackcorp VM and network by device | **GET** |
 | Virtual LAN | vlans | the VLANs related by customers | **GET,PUT,POST,DELETE** |
 | Virtual LAN IP | ipnetwork | the IP's by VLAN related by customer | **GET** |
-| Storage SFTP | storagesftp | List storage sftp by customer, create and update sftp settings | **GET, POST, PUT, DELETE** |
+| Storage SFTP | storagesftp | List , create, update and delete sftp settings by customer| **GET, POST, PUT, DELETE** |
 | Storage SFTP Regions | storagesftpregions | List storage sftp regions | **GET** |
-| Storage SFTP Users | storagesftpusers | List storage sftp users by customer | **GET, POST, PUT, DELETE** |
-| Storage S3 Credentials | s3/crendentials | List s3 credentials by customer, create and update s3 credentials | **GET, POST, PUT, DELETE** |
-| Storage S3 Buckets | s3/buckets | List s3 bucket by customer, create and update s3 buckets | **GET, POST, PUT, DELETE** |
+| Storage SFTP Users | storagesftpusers | List, create, update and delete storage sftp users by customer | **GET, POST, PUT, DELETE** |
+| Storage S3 Credentials | s3/crendentials | List, create, update and delete s3 credentials by customer | **GET, POST, PUT, DELETE** |
+| Storage S3 Buckets | s3/buckets | List, create, update, delete s3 buckets by customer | **GET, POST, PUT, DELETE** |
 | Storage S3 Buckets | s3/buckets/availability | Check s3 bucket availability | **GET** |
 | Storage S3 Regions | s3/regions | List s3 regions | **GET** |
 | Tickets | tickets | List tickets by customer | **GET, POST, PUT** |
